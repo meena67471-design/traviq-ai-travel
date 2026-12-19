@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="TRAVIQ — an AI-powered smart travel companion that helps travellers discover destinations. Illustration and motion system." />
+    <meta name="theme-color" content="#1F4E3D" />
+    <title>TRAVIQ — AI Travel Companion</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231F4E3D'/%3E%3Cpath d='M50 18 L58 42 L82 50 L58 58 L50 82 L42 58 L18 50 L42 42Z' fill='%23F2A25C'/%3E%3C/svg%3E" />
+    <script>
+      /* Visible diagnostics: if anything stops TRAVIQ from starting, say so instead of showing a blank page. */
+      (function () {
+        function show(msg) {
+          var r = document.getElementById('root');
+          if (r && !r.children.length) {
+            r.innerHTML = '<div style="font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:24px;background:#FCE3D2;color:#23302B;border-radius:20px"><b>TRAVIQ could not start.</b><br>' + msg + '<br><small>Try a hard refresh (Ctrl+Shift+R). If it persists, send this message to the developer.</small></div>';
+          }
+        }
+        window.addEventListener('error', function (e) { show(String((e && e.message) || 'Unknown error')); });
+        window.addEventListener('unhandledrejection', function (e) { show(String((e && e.reason) || 'Unhandled promise error')); });
+        setTimeout(function () { show('The app did not mount within 5 seconds.'); }, 5000);
+      })();
+    </script>
+  </head>
+  <body><noscript>TRAVIQ needs JavaScript enabled to run.</noscript><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>
